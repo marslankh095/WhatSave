@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "414876182409",
+    "firebase_url": "https://easylearn-6c60c.firebaseio.com",
+    "project_id": "easylearn-6c60c",
+    "storage_bucket": "easylearn-6c60c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:414876182409:android:0d6fe4cb1de02159f1e358",
+        "android_client_info": {
+          "package_name": "com.simplified.wsstatussaver.debug"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "414876182409-9n58lag5khluusmvnips5p5vvju6cchc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6aVGnnXQNS11TUc-3Ro2j2i1_apkOXB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "414876182409-9n58lag5khluusmvnips5p5vvju6cchc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:414876182409:android:9fb4fd9be18343daf1e358",
+        "android_client_info": {
+          "package_name": "com.test.easylearn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "414876182409-9n58lag5khluusmvnips5p5vvju6cchc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6aVGnnXQNS11TUc-3Ro2j2i1_apkOXB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "414876182409-9n58lag5khluusmvnips5p5vvju6cchc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
